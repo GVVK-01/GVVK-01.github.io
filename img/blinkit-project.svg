@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" fill="none">
+  <rect width="900" height="400" fill="#EAEFF6"/>
+  <path d="M0 80H900M0 160H900M0 240H900M0 320H900" stroke="#D9E1ED"/>
+  <rect x="72" y="32" width="756" height="336" rx="12" fill="#fff" stroke="#CBD6E2" stroke-width="2"/>
+  <path d="M72 80V44a12 12 0 0 1 12-12h732a12 12 0 0 1 12 12v36z" fill="#192D33"/>
+  <text x="102" y="63" fill="#fff" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="600">BlinkIt Sales Dashboard</text>
+  <rect x="102" y="98" width="218" height="74" rx="7" fill="#F1F5F3" stroke="#D3DFDC"/>
+  <text x="120" y="121" fill="#64777B" font-family="Segoe UI,Arial,sans-serif" font-size="13">TOTAL SALES</text>
+  <text x="120" y="155" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="600">₹1.20M</text>
+  <rect x="341" y="98" width="218" height="74" rx="7" fill="#F1F5F3" stroke="#D3DFDC"/>
+  <text x="359" y="121" fill="#64777B" font-family="Segoe UI,Arial,sans-serif" font-size="13">SALES RECORDS</text>
+  <text x="359" y="155" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="600">8,523</text>
+  <rect x="580" y="98" width="218" height="74" rx="7" fill="#F1F5F3" stroke="#D3DFDC"/>
+  <text x="598" y="121" fill="#64777B" font-family="Segoe UI,Arial,sans-serif" font-size="13">LOW-FAT SHARE</text>
+  <text x="598" y="155" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="600">64.6%</text>
+  <rect x="102" y="188" width="338" height="162" rx="7" fill="#F8FAF9" stroke="#D3DFDC"/>
+  <rect x="458" y="188" width="340" height="162" rx="7" fill="#F8FAF9" stroke="#D3DFDC"/>
+  <text x="120" y="213" fill="#64777B" font-family="Segoe UI,Arial,sans-serif" font-size="13">SALES BY OUTLET SIZE</text>
+  <text x="476" y="213" fill="#64777B" font-family="Segoe UI,Arial,sans-serif" font-size="13">TOP PRODUCT TYPES BY SALES</text>
+  <text x="120" y="247" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">Medium</text><rect x="180" y="230" width="186" height="24" rx="4" fill="#3764C8"/><text x="374" y="247" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">42.3%</text>
+  <text x="120" y="284" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">Small</text><rect x="180" y="267" width="163" height="24" rx="4" fill="#7FA99C"/><text x="351" y="284" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">37.0%</text>
+  <text x="120" y="321" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">Large</text><rect x="180" y="304" width="91" height="24" rx="4" fill="#22584F"/><text x="279" y="321" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">20.7%</text>
+  <text x="476" y="241" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">Fruits and vegetables</text><rect x="626" y="226" width="112" height="20" rx="4" fill="#3764C8"/><text x="746" y="241" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">14.8%</text>
+  <text x="476" y="271" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">Snack foods</text><rect x="626" y="256" width="111" height="20" rx="4" fill="#3764C8"/><text x="745" y="271" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">14.6%</text>
+  <text x="476" y="301" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">Household</text><rect x="626" y="286" width="86" height="20" rx="4" fill="#3764C8"/><text x="720" y="301" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">11.3%</text>
+  <text x="476" y="331" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">Frozen foods</text><rect x="626" y="316" width="75" height="20" rx="4" fill="#3764C8"/><text x="709" y="331" fill="#192D33" font-family="Segoe UI,Arial,sans-serif" font-size="14">9.9%</text>
+</svg>

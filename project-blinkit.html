@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BlinkIt Sales Dashboard — Sai Prudhvee GVVK</title>
+  <meta name="description" content="Power BI dashboard for BlinkIt grocery sales, item visibility, and customer ratings.">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,640&family=Outfit:wght@360;460;520;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="projects">
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="monogram">SP</span>
+        <span><strong>Sai Prudhvee GVVK</strong><small>Applied AI · Dresden</small></span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-menu">Menu</button>
+      <div class="topbar-right" id="site-menu">
+        <nav class="nav" id="site-nav" aria-label="Primary">
+          <a href="index.html" data-page="home">Home</a>
+          <a href="about.html" data-page="about">About</a>
+          <a href="experience.html" data-page="experience">Experience</a>
+          <a href="education.html" data-page="education">Education</a>
+          <a href="projects.html" data-page="projects">Projects</a>
+          <a href="skills.html" data-page="skills">Skills</a>
+          <a href="contact.html" data-page="contact">Contact</a>
+        </nav>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <a href="project-blinkit.html" lang="en" hreflang="en" aria-current="true">EN</a>
+          <a href="https://gvvk-01.github.io/de/project-blinkit.html" lang="de" hreflang="de">DE</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="main">
+    <p class="kicker"><a href="projects.html">Projects</a> · Business intelligence</p>
+    <h1>BlinkIt Sales Dashboard</h1>
+    <div class="page-intro">
+      <p>I developed a four-page Power BI dashboard on 8,523 grocery sales records to show which products and outlets drive sales, how visible the products are, and how customers rate them.</p>
+    </div>
+    <figure class="project-art">
+      <img src="img/blinkit-project.svg" alt="Illustration of the dashboard with total sales of 1.20 million rupees, sales by outlet size, and top product types">
+      <figcaption>Illustration with figures from the dashboard, not a screenshot of the report.</figcaption>
+    </figure>
+    <article class="panel">
+      <h2>What was developed</h2>
+      <ul class="clean">
+        <li>Cleaned the raw files in Power Query, linked sales, products, outlets, and cities in a data model, and wrote DAX measures for the key figures.</li>
+        <li>Built four report pages: sales, item visibility, ratings, and a combined overview.</li>
+        <li>Total sales come to ₹1.20M. Medium-sized outlets bring in 42.3% of sales and low-fat products 64.6%.</li>
+        <li>Tier 3 locations lead with 39.3% of sales. Fruits and vegetables and snack foods are the strongest product types.</li>
+      </ul>
+      <div class="tags">
+        <span class="tag">Power BI</span>
+        <span class="tag">DAX</span>
+        <span class="tag">Power Query</span>
+        <span class="tag">Excel</span>
+      </div>
+      <p>Related certificate: <a href="skills.html">Microsoft Certified: Power BI Data Analyst Associate (PL-300)</a>.</p>
+    </article>
+    <div class="actions">
+      <a class="btn btn-primary" href="project-airline.html">Airline delay models</a>
+      <a class="btn btn-ghost" href="projects.html">All projects</a>
+    </div>
+    <footer class="site">
+      <span>Sai Prudhvee GVVK · Dresden · <a href="https://www.linkedin.com/in/gvvk-sai-prudhvee-4129b71b6" target="_blank" rel="noopener noreferrer">LinkedIn</a></span>
+      <nav aria-label="Footer">
+        <a href="index.html">Home</a>
+        <a href="skills.html">Skills</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </footer>
+  </main>
+  <script src="js/site.js"></script>
+  <script src="js/effects.js" defer></script>
+</body>
+</html>
